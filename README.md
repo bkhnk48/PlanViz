@@ -31,6 +31,7 @@ This project requires **Python 3.10 or higher**. Choose one of the following met
         python3 -m venv venv
         source venv/bin/activate
         ```
+        Chú ý, nếu sử dụng `Ubuntu` qua `WSL` của **Windows** thì cần phải sử dụng các câu lệnh trên để activate môi trường ảo.
     * **Windows:**
         ```bash
         python -m venv venv
@@ -69,6 +70,9 @@ Open a terminal and type the following command:
 ```bash
 python3 script/run.py --map example/warehouse_small.map --plan example/warehouse_small_2024.json
 ```
+Chú ý, nhớ lại việc sử dụng Start-Kit ở thao tác giả lập thì đã tạo ra file output (chẳng hạn `test.json`) theo cách này:
+`./build/lifelong --inputFile ./example_problems/random.domain/random_32_32_20_100.json -o test.json`
+Vậy nên file ở đằng sau tham số `--plan` chính là file output đó. Việc cần làm bây giờ là sao chép file output vào đúng thư mục cần thiết.
 
 ## Tracker Transfer
 
